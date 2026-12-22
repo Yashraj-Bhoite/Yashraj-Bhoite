@@ -1,18 +1,60 @@
-# 💫 About Me:
-Data scientist building data pipelines and web applications, with growing focus on data engineering. Experienced in analytics, data modeling, and automation using Python and SQL, and actively learning modern data engineering tools and scalable systems.
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/hero-mobile-dark.svg">
+  <source media="(max-width: 600px)" srcset="assets/hero-mobile-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
+  <img src="assets/hero-light.svg" alt="Yashraj Bhoite, Data Scientist at Deye Inverter Technology" width="100%">
+</picture>
 
+I'm a data scientist at Deye Inverter Technology. I collect operations data, clean it, analyse it, and build the tools people use to act on it. I'm currently going deeper into data engineering.
 
-## 🌐 Socials:
-[![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/Yashraj Bhoite) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/mr.yashraj_5464) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/Yashraj Bhoite) [![Mastodon](https://img.shields.io/badge/-MASTODON-%232B90D9?logo=mastodon&logoColor=white)](https://mastodon.social/@Yashraj Rajendra Bhoite) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:yashrajyb000@gmail.com) 
+<a href="https://yashraj-bhoite.github.io"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/portfolio-dark.svg"><img src="assets/portfolio-light.svg" alt="Portfolio" height="42"></picture></a> <a href="https://www.linkedin.com/in/yashraj-bhoite-524b42263"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/linkedin-dark.svg"><img src="assets/linkedin-light.svg" alt="LinkedIn" height="42"></picture></a> <a href="mailto:yashrajyb000@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/email-dark.svg"><img src="assets/email-light.svg" alt="Email" height="42"></picture></a>
 
-# 💻 Tech Stack:
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=Yashraj-Bhoite&theme=dark&hide_border=false&include_all_commits=true&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=Yashraj-Bhoite&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Yashraj-Bhoite&theme=dark&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
+## How I work with data
 
----
-[![](https://visitcount.itsvg.in/api?id=Yashraj-Bhoite&icon=0&color=0)](https://visitcount.itsvg.in)
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/flow-mobile-dark.svg">
+  <source media="(max-width: 600px)" srcset="assets/flow-mobile-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/flow-dark.svg">
+  <img src="assets/flow-light.svg" alt="Collect: REST APIs, WhatsApp, IVR, Google Sheets. Move: Python, APScheduler, AWS Lambda. Store: PostgreSQL, MySQL, SQLite, Amazon S3. Analyse: pandas, NumPy, scikit-learn. Ship: Django, Next.js, React, Docker." width="100%">
+</picture>
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## Selected work
+
+<details open>
+<summary><b>Deye India Operations Portal</b>: complaints, stock, logistics and attendance in one place</summary>
+
+Replaces spreadsheets and phone calls with tracked workflows.
+
+- CRM for dealer and customer complaints, with IVR and WhatsApp intake
+- Logistics bookings, stock inward and outward forms, and attendance
+- Dockerised, with smoke tests that run before each deploy
+
+`Python` `Django` `SQLite` `Docker` `Railway`
+
+</details>
+
+<details>
+<summary><b>Data automations</b>: scheduled jobs that collect, archive and back up</summary>
+
+Three jobs that run on their own schedule.
+
+| Job | What it does | Built with |
+| :-- | :-- | :-- |
+| Complaint puller | Collects complaint data from an API every two hours and files it in a database | Python, APScheduler, SQLite |
+| Call log archive | Saves call logs to S3 every 30 minutes | AWS Lambda, SAM, EventBridge |
+| Sheets backup | Backs up important Google Sheets on a schedule and logs every run | Python |
+
+</details>
+
+<details>
+<summary><b>Ultron</b>: a voice assistant for PC and Android</summary>
+
+My version of [Open Ultron](https://github.com/codeWithNitish01/OpenUltron), which is built on Stanford's [OpenJarvis](https://github.com/open-jarvis/OpenJarvis). I've been working on the Android side: voice ID, live voice mode, call handling by voice and location answers.
+
+`Python` `Kotlin` `TypeScript`
+
+[See the code](https://github.com/Yashraj-Bhoite/Ultron)
+
+</details>
+
+More projects are on [my portfolio](https://yashraj-bhoite.github.io).
